@@ -1,0 +1,386 @@
+{
+  "tickets": [
+    {
+      "id": "0ee3631f-50d9-4ddf-b4d1-8cb46fca37c7",
+      "title": "Problema 1",
+      "description": "Ocurrió un error en el sistema",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "Jhnn"
+    },
+    {
+      "id": "d54c8dc1-afd4-4eee-918f-325e2918d0ce",
+      "title": "Prueba mail",
+      "description": "Probando envío",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "3644b576-e40b-415f-a439-0565344d42f0",
+      "title": "Prueba mail",
+      "description": "Probando envío",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "3c918b6a-190e-470a-95ee-4c7891c73d52",
+      "title": "Prueba mail",
+      "description": "Probando envío",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "22422330-4c45-4a81-a208-b739528f8d21",
+      "title": "Prueba mail",
+      "description": "olabola",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "f0d59e41-2704-49a2-ac1d-5f1d2e0d43e9",
+      "title": "Prueba mail",
+      "description": "olabola",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "5b8c28b5-17ad-4818-a55c-12f9cbcb65b5",
+      "title": "Prueba mail",
+      "description": "xd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "570a6ec8-04f6-47f2-af85-74661bef7fc3",
+      "title": "Prueba mail",
+      "description": "efsfksdjfsdfxxddddd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "7505241e-6e20-49a7-b0ca-e43924ea09dc",
+      "title": "Prueba mail",
+      "description": "ekide",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "8ec788fa-9ac8-49af-8cc5-eaf3be6300dd",
+      "title": "Prueba mail",
+      "description": "ekide",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "1330709b-af07-4a9e-8950-6cb59a96b628",
+      "title": "Prueba mail",
+      "description": "asdasd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "1a20a041-11e0-41be-ac11-c2618646d4a7",
+      "title": "Prueba mail",
+      "description": "aqqqq",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "ed9f2db6-fe3e-4361-bda0-83e9a34a1437",
+      "title": "Prueba mail",
+      "description": "aqqqq",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "bb8be69d-f1c4-43eb-ae2d-e64af2c2e939",
+      "title": "Prueba mail",
+      "description": "aqqqq",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "e0b95da2-fe07-49ad-885f-ee145ce9f922",
+      "title": "Prueba mail",
+      "description": "aqqqq",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "d0422e5d-bdd2-404f-84b9-b0e71898f624",
+      "title": "Prueba mail",
+      "description": "aqqqq",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "08b5db85-558a-4431-9b4a-bf6d3322be5a",
+      "title": "Prueba mail",
+      "description": "aqqqq",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "5eb98041-ef38-4f2c-80ee-f842f7ff727c",
+      "title": "Prueba mail",
+      "description": "aqqqq",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "9a978c63-e286-420a-9376-bc43d6e5274f",
+      "title": "Prueba mail",
+      "description": "asdasdasdasd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "dfc2a87a-1c30-45a3-b369-9b8ef30375d5",
+      "title": "Prueba mail",
+      "description": "asdasdasdasd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "eb6c0c01-74d7-401a-9a8b-e3524e6379e8",
+      "title": "Prueba mail",
+      "description": "asdasdasd234234234asd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "150102fe-5ba9-45b0-abf2-b7838edf80f4",
+      "title": "Prueba mail",
+      "description": "asdasdasd234234234asd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "941e18e2-60d4-44ee-9354-1c6f77a744e5",
+      "title": "Prueba mail",
+      "description": "asdasdasd234234234asd",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "944742d9-4fba-4526-b04e-63d691769e41",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "0ee3631f-50d9-4ddf-b4d1-8cb46fca37c7"
+    },
+    {
+      "id": "6845f8e9-b28f-4c20-afd2-729b01f59b07",
+      "type": "email",
+      "message": "El ticket 0ee3631f-50d9-4ddf-b4d1-8cb46fca37c7 fue asignado a Jhnn",
+      "status": "pending",
+      "ticketId": "0ee3631f-50d9-4ddf-b4d1-8cb46fca37c7"
+    },
+    {
+      "id": "347cca42-4a9f-4c80-995e-e337e283360e",
+      "type": "email",
+      "message": "El ticket 0ee3631f-50d9-4ddf-b4d1-8cb46fca37c7 fue asignado a Jhnn",
+      "status": "pending",
+      "ticketId": "0ee3631f-50d9-4ddf-b4d1-8cb46fca37c7"
+    },
+    {
+      "id": "a21a2ee8-42bf-4948-a5b3-28f967c22769",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "4ffeedd1-e444-42e8-9717-db2e51a5ae74"
+    },
+    {
+      "id": "2db4e216-4f27-4fc1-abca-c5102e94ca99",
+      "type": "email",
+      "message": "El ticket 4ffeedd1-e444-42e8-9717-db2e51a5ae74 fue asignado a Jhnn",
+      "status": "pending",
+      "ticketId": "4ffeedd1-e444-42e8-9717-db2e51a5ae74"
+    },
+    {
+      "id": "78257f5a-c6e6-4083-b554-833ef688c1a0",
+      "type": "push",
+      "message": "El ticket 4ffeedd1-e444-42e8-9717-db2e51a5ae74 cambió a asignado",
+      "status": "pending",
+      "ticketId": "4ffeedd1-e444-42e8-9717-db2e51a5ae74"
+    },
+    {
+      "id": "e4284808-d762-4e97-920d-40285855e90d",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "d54c8dc1-afd4-4eee-918f-325e2918d0ce"
+    },
+    {
+      "id": "96980254-056c-4d19-8d09-be2f2528b109",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "3644b576-e40b-415f-a439-0565344d42f0"
+    },
+    {
+      "id": "2f9256d9-ff7e-4363-925e-e2953aab11cd",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "3c918b6a-190e-470a-95ee-4c7891c73d52"
+    },
+    {
+      "id": "a41831f5-7c99-435a-aea5-ce49b475990a",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "22422330-4c45-4a81-a208-b739528f8d21"
+    },
+    {
+      "id": "d1d936a0-3cf6-49a6-82db-fb21d36e2d32",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "f0d59e41-2704-49a2-ac1d-5f1d2e0d43e9"
+    },
+    {
+      "id": "1f27cb77-ccbc-4132-a01d-978a43bf8d35",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "5b8c28b5-17ad-4818-a55c-12f9cbcb65b5"
+    },
+    {
+      "id": "74849a95-8ea5-4cad-93c3-3bc5d1a81cda",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "570a6ec8-04f6-47f2-af85-74661bef7fc3"
+    },
+    {
+      "id": "cd0fa49b-9ad5-4912-98d7-f2bccb1843c6",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "7505241e-6e20-49a7-b0ca-e43924ea09dc"
+    },
+    {
+      "id": "047fc3df-5abe-47a6-a767-5891f0f68508",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "8ec788fa-9ac8-49af-8cc5-eaf3be6300dd"
+    },
+    {
+      "id": "09855a2c-6fc6-4ebd-a87b-ff5bf14f9e5c",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "1330709b-af07-4a9e-8950-6cb59a96b628"
+    },
+    {
+      "id": "a209b8fd-8e41-494d-a9d4-0d47ab29b62c",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "1a20a041-11e0-41be-ac11-c2618646d4a7"
+    },
+    {
+      "id": "42705171-6390-49d7-a1fd-809a94452a71",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "ed9f2db6-fe3e-4361-bda0-83e9a34a1437"
+    },
+    {
+      "id": "5f62d5b7-cfe6-4789-b43c-ea9bd207b5a7",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "bb8be69d-f1c4-43eb-ae2d-e64af2c2e939"
+    },
+    {
+      "id": "531801a0-be66-456c-85d3-67ced0d887a2",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "e0b95da2-fe07-49ad-885f-ee145ce9f922"
+    },
+    {
+      "id": "3ffa726f-1da1-44b8-8993-067caef076b9",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "d0422e5d-bdd2-404f-84b9-b0e71898f624"
+    },
+    {
+      "id": "a118369d-9363-4de7-94bd-a03bfe781e2a",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "08b5db85-558a-4431-9b4a-bf6d3322be5a"
+    },
+    {
+      "id": "94a40e7e-fb8e-4aa1-950f-55f6af35a67f",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "5eb98041-ef38-4f2c-80ee-f842f7ff727c"
+    },
+    {
+      "id": "5168b6af-00ce-43ad-8276-4eddd98640a2",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "9a978c63-e286-420a-9376-bc43d6e5274f"
+    },
+    {
+      "id": "d1af9a47-94dc-41db-bae3-eb8ccfc8d329",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "dfc2a87a-1c30-45a3-b369-9b8ef30375d5"
+    },
+    {
+      "id": "af131be4-25ef-4d10-b884-29388f492f25",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "eb6c0c01-74d7-401a-9a8b-e3524e6379e8"
+    },
+    {
+      "id": "fa073bc3-a433-48a3-986e-96dbb10427b0",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "150102fe-5ba9-45b0-abf2-b7838edf80f4"
+    },
+    {
+      "id": "2301c73b-db90-4f97-97f7-42e3298d9f9b",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba mail",
+      "status": "pending",
+      "ticketId": "941e18e2-60d4-44ee-9354-1c6f77a744e5"
+    }
+  ]
+}
